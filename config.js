@@ -129,7 +129,7 @@ const TEMPLATES = {
   },
 
   C: {
-    label: "第二戶七成",
+    label: "116年稅額調整",
     file: "templates/template_c.jpg",
 
     photo: {
