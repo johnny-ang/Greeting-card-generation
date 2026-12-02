@@ -129,20 +129,20 @@ const TEMPLATES = {
   },
 
   C: {
-    label: "116年稅額調高",
+    label: "第二戶七成",
     file: "templates/template_c.jpg",
 
     photo: {
-      x: 0.0093,
-      y: 0.1131,
-      width: 0.3182,
-      height: 0.4257,
+      x: 0.016,
+      y: 0.0281,
+      width: 0.2774,
+      height: 0.3757,
       fit: "contain",
     },
 
     name: {
-      x: 0.7138,
-      y: 0.8777,
+      x: 0.7155,
+      y: 0.8877,
       size: 0.04,
       weight: "700",
       color: "#1A3A6B",
@@ -158,7 +158,7 @@ const TEMPLATES = {
 
     phone: {
       x: 0.6621,
-      y: 0.9252,
+      y: 0.9369,
       size: 0.04,
       weight: "700",
       color: "#1A3A6B",
@@ -173,14 +173,14 @@ const TEMPLATES = {
 
     brand: {
       x: 0.087,
-      y: 0.8377,
+      y: 0.8544,
       width: 0.3572,
       height: 0.061,
     },
 
     branch: {
       x: 0.2777,
-      y: 0.9127,
+      y: 0.9294,
       size: 0.04,
       weight: "700",
       color: "#1A3A6B",
