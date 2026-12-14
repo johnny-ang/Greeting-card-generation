@@ -9,8 +9,8 @@ const TEMPLATES = {
     file: "templates/template_a.jpg",
 
     photo: {
-      x: 0.3657,
-      y: 0.1064,
+      x: 0.3007,
+      y: 0.1047,
       width: 0.5918,
       height: 0.6861,
       fit: "contain",
