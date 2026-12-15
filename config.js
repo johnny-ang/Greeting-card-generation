@@ -52,6 +52,7 @@ const TEMPLATES = {
       y: 0.8544,
       width: 0.3572,
       height: 0.061,
+    },   
 
     branch: {
       x: 0.6626,
@@ -118,6 +119,7 @@ const TEMPLATES = {
       y: 0.8544,
       width: 0.3572,
       height: 0.061,
+    },   
 
     branch: {
       x: 0.6909,
