@@ -48,14 +48,14 @@ const TEMPLATES = {
     },
 
     brand: {
-      x: 0,
-      y: 0.8628,
+      x: 0.0017,
+      y: 0.8828,
       width: 0.3838,
       height: 0.1189,
     },
 
     branch: {
-      x: 0.6626,
+      x: 0.6743,
       y: 0.9301,
       size: 0.06,
       weight: "700",
