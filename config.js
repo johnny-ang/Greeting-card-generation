@@ -48,8 +48,8 @@ const TEMPLATES = {
     },
 
     brand: {
-      x: 0.0487,
-      y: 0.8861,
+      x: 0.007,
+      y: 0.8794,
       width: 0.3522,
       height: 0.0902,
     },
@@ -115,10 +115,10 @@ const TEMPLATES = {
     },
 
     brand: {
-      x: 0.087,
-      y: 0.8544,
-      width: 0.3572,
-      height: 0.061,
+      x: 0,
+      y: 0.8894,
+      width: 0.4955,
+      height: 0.1356,
     },
 
     branch: {
