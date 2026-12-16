@@ -17,7 +17,7 @@ const TEMPLATES = {
     },
 
     name: {
-      x: 0.5201,
+      x: 0.5668,
       y: 0.7561,
       size: 0.06,
       weight: "700",
@@ -33,8 +33,8 @@ const TEMPLATES = {
     },
 
     phone: {
-      x: 0.3455,
-      y: 0.8335,
+      x: 0.2722,
+      y: 0.8318,
       size: 0.06,
       weight: "700",
       color: "#000000",
@@ -48,10 +48,10 @@ const TEMPLATES = {
     },
 
     brand: {
-      x: 0.007,
-      y: 0.8794,
-      width: 0.3772,
-      height: 0.1106,
+      x: 0,
+      y: 0.8628,
+      width: 0.3838,
+      height: 0.1189,
     },
 
     branch: {
@@ -116,7 +116,7 @@ const TEMPLATES = {
 
     brand: {
       x: 0,
-      y: 0.8478,
+      y: 0.8461,
       width: 0.4725,
       height: 0.1206,
     },
