@@ -5,7 +5,7 @@
 const TEMPLATES = {
 
   A: {
-    label: "永義中秋賀卡",
+    label: "聖誕賀卡A",
     file: "templates/template_a.jpg",
 
     photo: {
@@ -72,7 +72,7 @@ const TEMPLATES = {
   },
 
   B: {
-    label: "永慶中秋賀卡",
+    label: "聖誕賀卡B",
     file: "templates/template_b.jpg",
 
     photo: {
