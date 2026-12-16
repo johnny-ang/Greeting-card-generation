@@ -9,7 +9,7 @@ const TEMPLATES = {
     file: "templates/template_a.jpg",
 
     photo: {
-      x: 0.3973,
+      x: 0.4256,
       y: 0.1047,
       width: 0.5918,
       height: 0.6861,
@@ -17,8 +17,8 @@ const TEMPLATES = {
     },
 
     name: {
-      x: 0.3618,
-      y: 0.7594,
+      x: 0.5201,
+      y: 0.7561,
       size: 0.06,
       weight: "700",
       color: "#000000",
@@ -33,7 +33,7 @@ const TEMPLATES = {
     },
 
     phone: {
-      x: 0.2472,
+      x: 0.3455,
       y: 0.8335,
       size: 0.06,
       weight: "700",
@@ -50,8 +50,8 @@ const TEMPLATES = {
     brand: {
       x: 0.007,
       y: 0.8794,
-      width: 0.3522,
-      height: 0.0902,
+      width: 0.3772,
+      height: 0.1106,
     },
 
     branch: {
@@ -116,9 +116,9 @@ const TEMPLATES = {
 
     brand: {
       x: 0,
-      y: 0.8894,
-      width: 0.4955,
-      height: 0.1356,
+      y: 0.8478,
+      width: 0.4725,
+      height: 0.1206,
     },
 
     branch: {
