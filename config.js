@@ -5,7 +5,7 @@
 const TEMPLATES = {
 
   A: {
-    label: "聖誕賀卡A",
+    label: "永義中秋賀卡",
     file: "templates/template_a.jpg",
 
     photo: {
@@ -72,7 +72,7 @@ const TEMPLATES = {
   },
 
   B: {
-    label: "聖誕賀卡B",
+    label: "永慶中秋賀卡",
     file: "templates/template_b.jpg",
 
     photo: {
@@ -143,16 +143,16 @@ const TEMPLATES = {
     file: "templates/template_c.jpg",
 
     photo: {
-      x: 0.016,
-      y: 0.0281,
-      width: 0.2774,
-      height: 0.3757,
+      x: 0.5427,
+      y: 0.0531,
+      width: 0.4315,
+      height: 0.6215,
       fit: "contain",
     },
 
     name: {
-      x: 0.7155,
-      y: 0.8877,
+      x: 0.7122,
+      y: 0.706,
       size: 0.04,
       weight: "700",
       color: "#1A3A6B",
@@ -167,8 +167,8 @@ const TEMPLATES = {
     },
 
     phone: {
-      x: 0.6621,
-      y: 0.9369,
+      x: 0.1871,
+      y: 0.7719,
       size: 0.04,
       weight: "700",
       color: "#1A3A6B",
@@ -177,8 +177,8 @@ const TEMPLATES = {
       glow: false,
       align: "left",
       letterSpacing: 0,
-      width: 0.3621,
-      height: 0.0802,
+      width: 0.8104,
+      height: 0.101,
     },
 
     brand: {
@@ -189,8 +189,8 @@ const TEMPLATES = {
     },
 
     branch: {
-      x: 0.2777,
-      y: 0.9294,
+      x: 0.466,
+      y: 0.8594,
       size: 0.04,
       weight: "700",
       color: "#1A3A6B",
@@ -199,8 +199,8 @@ const TEMPLATES = {
       glow: false,
       align: "center",
       letterSpacing: 0,
-      width: 0.3681,
-      height: 0.0543,
+      width: 0.5332,
+      height: 0.1052,
     },
 
   },
