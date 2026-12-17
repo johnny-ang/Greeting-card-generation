@@ -167,7 +167,7 @@ const TEMPLATES = {
     },
 
     phone: {
-      x: 0.3554,
+      x: 0.4421,
       y: 0.8002,
       size: 0.08,
       weight: "700",
@@ -189,7 +189,7 @@ const TEMPLATES = {
     },
 
     branch: {
-      x: 0.6344,
+      x: 0.6944,
       y: 0.926,
       size: 0.06,
       weight: "700",
@@ -210,16 +210,16 @@ const TEMPLATES = {
     file: "templates/template_d.jpg",
 
     photo: {
-      x: 0.6691,
-      y: 0.7198,
-      width: 0.2984,
-      height: 0.261,
+      x: 0.4957,
+      y: 0.0765,
+      width: 0.4618,
+      height: 0.6581,
       fit: "contain",
     },
 
     name: {
-      x: 0.1821,
-      y: 0.9311,
+      x: 0.5804,
+      y: 0.7228,
       size: 0.05,
       weight: "700",
       color: "#1A3A6B",
@@ -234,8 +234,8 @@ const TEMPLATES = {
     },
 
     phone: {
-      x: 0.4772,
-      y: 0.9319,
+      x: 0.1306,
+      y: 0.7703,
       size: 0.05,
       weight: "700",
       color: "#1A3A6B",
@@ -244,8 +244,8 @@ const TEMPLATES = {
       glow: false,
       align: "center",
       letterSpacing: 0,
-      width: 0.3803,
-      height: 0.064,
+      width: 0.8136,
+      height: 0.096,
     },
 
     brand: {
@@ -256,8 +256,8 @@ const TEMPLATES = {
     },
 
     branch: {
-      x: 0.4827,
-      y: 0.8527,
+      x: 0.481,
+      y: 0.8827,
       size: 0.04,
       weight: "700",
       color: "#1A3A6B",
@@ -266,8 +266,8 @@ const TEMPLATES = {
       glow: false,
       align: "center",
       letterSpacing: 0,
-      width: 0.4114,
-      height: 0.0661,
+      width: 0.4298,
+      height: 0.0952,
     },
 
   },
