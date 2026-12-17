@@ -181,7 +181,7 @@ const TEMPLATES = {
       height: 0.101,
     },
 
-    brand: null,,
+    brand: null,
 
     branch: {
       x: 0.6944,
@@ -243,7 +243,7 @@ const TEMPLATES = {
       height: 0.096,
     },
 
-    brand: null,,
+    brand: null,
 
     branch: {
       x: 0.6443,
