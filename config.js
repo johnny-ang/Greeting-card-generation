@@ -5,7 +5,7 @@
 const TEMPLATES = {
 
   A: {
-    label: "永義中秋賀卡",
+    label: "2026聖誕A",
     file: "templates/template_a.jpg",
 
     photo: {
@@ -72,7 +72,7 @@ const TEMPLATES = {
   },
 
   B: {
-    label: "永慶中秋賀卡",
+    label: "2026聖誕B",
     file: "templates/template_b.jpg",
 
     photo: {
@@ -139,7 +139,7 @@ const TEMPLATES = {
   },
 
   C: {
-    label: "116年稅額調整",
+    label: "永慶2027",
     file: "templates/template_c.jpg",
 
     photo: {
@@ -181,12 +181,7 @@ const TEMPLATES = {
       height: 0.101,
     },
 
-    brand: {
-      x: 0.087,
-      y: 0.8544,
-      width: 0.3572,
-      height: 0.061,
-    },
+    brand: null,,
 
     branch: {
       x: 0.6944,
@@ -206,7 +201,7 @@ const TEMPLATES = {
   },
 
   D: {
-    label: "青安3.0",
+    label: "永義2027",
     file: "templates/template_d.jpg",
 
     photo: {
@@ -248,12 +243,7 @@ const TEMPLATES = {
       height: 0.096,
     },
 
-    brand: {
-      x: 0.0337,
-      y: 0.8184,
-      width: 0.2588,
-      height: 0.0658,
-    },
+    brand: null,,
 
     branch: {
       x: 0.6443,
