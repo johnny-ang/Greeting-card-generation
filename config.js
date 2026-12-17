@@ -234,7 +234,7 @@ const TEMPLATES = {
     },
 
     phone: {
-      x: 0.6139,
+      x: 0.5122,
       y: 0.8087,
       size: 0.08,
       weight: "700",
