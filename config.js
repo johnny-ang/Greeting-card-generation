@@ -167,7 +167,7 @@ const TEMPLATES = {
     },
 
     phone: {
-      x: 0.4421,
+      x: 0.4871,
       y: 0.8002,
       size: 0.08,
       weight: "700",
@@ -218,8 +218,8 @@ const TEMPLATES = {
     },
 
     name: {
-      x: 0.5804,
-      y: 0.7228,
+      x: 0.6504,
+      y: 0.7245,
       size: 0.05,
       weight: "700",
       color: "#1A3A6B",
@@ -236,14 +236,14 @@ const TEMPLATES = {
     phone: {
       x: 0.1306,
       y: 0.7703,
-      size: 0.05,
+      size: 0.08,
       weight: "700",
       color: "#1A3A6B",
       strokeColor: "#FFFFFF",
       strokeWidth: 0.0058,
       glow: false,
       align: "center",
-      letterSpacing: 0,
+      letterSpacing: 0.03,
       width: 0.8136,
       height: 0.096,
     },
@@ -256,9 +256,9 @@ const TEMPLATES = {
     },
 
     branch: {
-      x: 0.481,
-      y: 0.8827,
-      size: 0.04,
+      x: 0.576,
+      y: 0.9127,
+      size: 0.05,
       weight: "700",
       color: "#1A3A6B",
       strokeColor: "#FFFFFF",
