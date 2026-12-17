@@ -235,7 +235,7 @@ const TEMPLATES = {
 
     phone: {
       x: 0.5122,
-      y: 0.8087,
+      y: 0.817,
       size: 0.08,
       weight: "700",
       color: "#1A3A6B",
