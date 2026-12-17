@@ -176,7 +176,7 @@ const TEMPLATES = {
       strokeWidth: 0.003,
       glow: false,
       align: "center",
-      letterSpacing: 0.5,
+      letterSpacing: 0.05,
       width: 0.8104,
       height: 0.101,
     },
